@@ -1,4 +1,4 @@
-// Certification roadmaps. Exam facts checked on the official pages on 23 Nov 2026;
+// Certification roadmaps. Exam facts checked on the official pages on 30 Nov 2026;
 // providers change prices and versions, so every page links to the official source.
 export type ResourceKind = "Official" | "Video" | "Docs" | "Practice" | "Hands-on";
 export type Resource = { title: string; kind: ResourceKind; href: string; note?: string };
@@ -285,7 +285,7 @@ export const certs: Cert[] = [
   },
 ];
 
-export const certsCheckedOn = "23 Nov 2026";
+export const certsCheckedOn = "30 Nov 2026";
 export const STAGES: { stage: Stage; blurb: string }[] = [
   { stage: "Start here", blurb: "Foundational exams. Prove you speak cloud." },
   { stage: "Get hired", blurb: "Associate-level exams employers ask for in job posts." },
