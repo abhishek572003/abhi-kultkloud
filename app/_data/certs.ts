@@ -1,4 +1,4 @@
-// Certification roadmaps. Exam facts checked on the official pages on 22 Dec 2026;
+// Certification roadmaps. Exam facts checked on the official pages on 29 Dec 2026;
 // providers change prices and versions, so every page links to the official source.
 export type ResourceKind = "Official" | "Video" | "Docs" | "Practice" | "Hands-on";
 export type Resource = { title: string; kind: ResourceKind; href: string; note?: string };
@@ -269,11 +269,11 @@ export const certs: Cert[] = [
   {
     slug: "azure-devops-engineer", stage: "Level up", code: "AZ-400", name: "Microsoft Certified: DevOps Engineer Expert", provider: "Microsoft", level: "Intermediate", weeks: "8–10 weeks",
     summary: "Design and run DevOps on Azure and GitHub: source control, pipelines, security and instrumentation.",
-    forWho: "Engineers who already hold AZ-104 or AZ-204 (one is required for the Expert title).",
-    facts: [{ label: "Exam", value: "AZ-400" }, { label: "Prerequisite", value: "AZ-104 or AZ-204" }, { label: "Price", value: "Varies by country" }, { label: "Renewal", value: "Free, yearly" }, { label: "Retires", value: "1 Feb 2027, replaced by AZ-401" }],
+    forWho: "Engineers who already hold AZ-104 or the now-retired AZ-204 (one is required for the Expert title).",
+    facts: [{ label: "Exam", value: "AZ-400" }, { label: "Prerequisite", value: "AZ-104 (or AZ-204, now retired)" }, { label: "Price", value: "Varies by country" }, { label: "Renewal", value: "Free, yearly" }, { label: "Retires", value: "1 Feb 2027, replaced by AZ-401" }],
     official: "https://learn.microsoft.com/en-us/credentials/certifications/devops-engineer/", feedTopic: "azure",
     steps: [
-      { id: "prereq", title: "Get AZ-104 (or AZ-204) first", why: "The Expert certification needs one of them.", resources: [
+      { id: "prereq", title: "Get AZ-104 first", why: "The Expert certification needs it. AZ-204, the other option, is retired.", resources: [
         { title: "AZ-104 roadmap", kind: "Hands-on", href: "/certifications/azure-administrator" } ] },
       { id: "course", title: "Watch a full course", why: "Covers Azure Pipelines and GitHub Actions side by side.", resources: [
         { title: "AZ-400 full course", kind: "Video", href: yt("11KT1hPNkY4"), note: "freeCodeCamp · 7h 38m" } ] },
@@ -285,7 +285,7 @@ export const certs: Cert[] = [
   },
 ];
 
-export const certsCheckedOn = "22 Dec 2026";
+export const certsCheckedOn = "29 Dec 2026";
 export const STAGES: { stage: Stage; blurb: string }[] = [
   { stage: "Start here", blurb: "Foundational exams. Prove you speak cloud." },
   { stage: "Get hired", blurb: "Associate-level exams employers ask for in job posts." },
